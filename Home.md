@@ -7,4 +7,3 @@ Welcome to the PsychSim wiki!
 2.
 3.
 4. Read [Documentation](https://psychsim.readthedocs.io/en/latest/)
-5. Profit
